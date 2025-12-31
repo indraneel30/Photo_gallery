@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gesture-Driven Photo Gallery
 
 A production-ready React Native photo gallery application with smooth gesture-driven interactions including pinch-to-zoom, pan, and swipe navigation.
@@ -190,3 +191,7 @@ This project is created for portfolio and technical evaluation purposes.
 
 
 
+=======
+# Photo_gallery
+Gesture driven photo gallery
+>>>>>>> ecb4e06e9c4b1e2f295c6c34c49ee87970b8aa8a
